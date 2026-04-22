@@ -88,7 +88,7 @@ def handle_text(m):
         
         chat_completion = client.chat.completions.create(
             messages=[
-                {"role": "system", "content": "أنت مساعد خبير في ماين كرافت (Bedrock & Java). ساعد المتابعين في قناة @minecrafebmods."},
+                {"role": "system", "content": "أنت مساعد خبير في ماين كرافت (Bedrock & Java). ساعد المتابعين في قناة @MCFB_MODS."},
                 {"role": "user", "content": m.text}
             ],
             model="llama-3.1-8b-instant",
