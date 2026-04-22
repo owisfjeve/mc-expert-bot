@@ -2,4 +2,3 @@ pyTelegramBotAPI
 groq
 flask
 Pillow
-gunicorn
